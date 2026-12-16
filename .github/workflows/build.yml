@@ -1,0 +1,19 @@
+name: Build iOS Mod
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for iOS
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: iOS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-mod
+          path: build/*.geode
