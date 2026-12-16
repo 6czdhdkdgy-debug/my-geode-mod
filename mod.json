@@ -1,0 +1,44 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.209",
+    "android": "2.209",
+    "mac": "2.209",
+    "ios": "2.209"
+  },
+  "id": "vqle19.input-buffer",
+  "name": "Input Buffer",
+  "version": "v1.0.0",
+  "developer": "VqLe19",
+  "description": "Remembers clicks made slightly too early and fires them when you land.",
+  "settings": {
+    "buffer-enabled": {
+      "type": "bool",
+      "name": "Enabled",
+      "default": true
+    },
+    "buffer-landings": {
+      "type": "bool",
+      "name": "Buffer landings",
+      "description": "Early clicks fire when you land (cube, ball, robot, spider).",
+      "default": true
+    },
+    "buffer-orbs": {
+      "type": "bool",
+      "name": "Buffer orbs",
+      "description": "Early clicks fire when you touch an orb (all modes).",
+      "default": true
+    },
+    "buffer-window": {
+      "type": "float",
+      "name": "Buffer window (ms)",
+      "description": "How early a click can be and still count.",
+      "default": 80,
+      "min": 10,
+      "max": 250,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
